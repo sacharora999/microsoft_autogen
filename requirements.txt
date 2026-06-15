@@ -1,0 +1,7 @@
+autogen-agentchat
+python-dotenv
+ipykernel
+autogen-ext[openai]
+aiohttp
+autogen-core
+pydantic
